@@ -1,0 +1,7 @@
+Flask==2.3.4
+tensorflow==2.20.0
+numpy
+pillow
+matplotlib>=3.3.0
+scikit-learn>=1.0.0
+
